@@ -8,11 +8,13 @@
 - Email: info@shreeshyamrubber.com
 - India office: FF-47, Signature Global Park, Sector 36, Gurugram
 - Canada office: 12840 Centreville Creek Road, Caledon, Toronto, Canada
+- Factory: IMT Sohna, Haryana, India
+- The products listed are examples, not a full range. The company makes any rubber profile, PVC item or moulded part to the customer's own design.
 - Prices are given for each enquiry. Sizes, materials and temperature ranges on the site are typical and are confirmed for every order.
 
 ## Main Pages
 
-- [All products](https://jasunngrowthsolutions.github.io/shree-shyam-rubber/products/): 31 products by industry
+- [Products](https://jasunngrowthsolutions.github.io/shree-shyam-rubber/products/): examples of what the company makes, by industry
 - [Rubber materials](https://jasunngrowthsolutions.github.io/shree-shyam-rubber/materials/): EPDM, silicone, neoprene, nitrile, natural rubber, PVC and TPE compared
 - [Our story](https://jasunngrowthsolutions.github.io/shree-shyam-rubber/about/): who the company is and how a part gets made
 - [Contact](https://jasunngrowthsolutions.github.io/shree-shyam-rubber/contact/): phone, WhatsApp, email and both offices
@@ -27,7 +29,7 @@
 - [Solar and Electrical Panels](https://jasunngrowthsolutions.github.io/shree-shyam-rubber/industries/solar-and-electrical/): Channel gaskets that cushion solar glass in its frame, and door seals that keep dust and rain out of electrical cabinets.
 - [Industrial and Moulded Parts](https://jasunngrowthsolutions.github.io/shree-shyam-rubber/industries/industrial-and-moulded/): O-rings, grommets, bushes, bellows and custom parts pressed in a mould, in the rubber your machine needs.
 
-## Products
+## Example Products
 
 - [Door Seal](https://jasunngrowthsolutions.github.io/shree-shyam-rubber/products/door-seal/): A hollow bulb that squashes when the door shuts, on a grip that pushes straight on to the metal edge.
 - [Glass Run Channel](https://jasunngrowthsolutions.github.io/shree-shyam-rubber/products/glass-run/): Lines the window slot so the glass slides quietly and stays dry inside. Can be ordered flocked.
